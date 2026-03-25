@@ -1,5 +1,5 @@
 # Upgrade Factory MCP — Design Document
-
+ 
 ## 1. Document Control
 
 **Document Title:** Upgrade Factory MCP Design Document  
